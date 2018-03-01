@@ -6,7 +6,6 @@
 # Horizontal
 ## Top of the screen
 ![Horizontal - top of the screen](https://github.com/jozseflehocz/londonScoreSheet/blob/master/Screenshot_2018-03-01-21-17-14.png)
-# Horizontal
 ## Bottom of the screen
 ![Horizontal - bottom of the screen](https://github.com/jozseflehocz/londonScoreSheet/blob/master/Screenshot_2018-03-01-21-13-55.png)
 
