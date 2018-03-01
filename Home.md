@@ -1,1 +1,1 @@
-Welcome to the londonScoreSheet wiki!
+Welcome to the London Score Sheet application wiki!
